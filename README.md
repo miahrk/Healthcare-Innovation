@@ -1,4 +1,6 @@
-# Primopredaja smjene uz NFC narukvicu i glasovni unos
+# NurseLink
+
+**Primopredaja smjene uz NFC narukvicu i glasovni unos**
 
 **Idejno rješenje za AI2MED hackathon, izazov 12: poboljšanje prijenosa informacija između zdravstvenih djelatnika.**
 
